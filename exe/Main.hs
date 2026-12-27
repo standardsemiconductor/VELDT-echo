@@ -9,4 +9,5 @@ main = do
   c"yosys -q -p \"synth_ice40 -top Echo -json build/Echo.json\" build/Echo.topEntity/Echo.v"
   c"nextpnr-ice40 --up5k --package sg48 --pcf Echo.pcf --asc build/Echo.asc --json build/Echo.json"
   c"icepack build/Echo.asc build/Echo.bin"
+  c"iceprog build/Echo.bin"
   where c=callCommand
