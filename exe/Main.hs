@@ -1,4 +1,6 @@
 module Main (main) where
 
+import Clash.Main
+
 main :: IO ()
-main = putStrLn "Hello, Haskell!"
+main = defaultMain ["-fclash-hdldir","build","Echo","--verilog"]
