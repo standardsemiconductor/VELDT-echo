@@ -38,6 +38,7 @@ executable echo
   build-depends:
     base < 5,
     clash-ghc,
+    process,
     VELDT-echo
 
 test-suite test

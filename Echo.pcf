@@ -1,0 +1,3 @@
+set_io tx 17
+set_io rx 15
+set_io clk 35
