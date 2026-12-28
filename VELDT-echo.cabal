@@ -12,6 +12,7 @@ category:           Hardware
 build-type:         Simple
 extra-doc-files:    CHANGELOG.md
                     README.md
+data-files:         Echo.pcf
 
 source-repository head
   type: git
