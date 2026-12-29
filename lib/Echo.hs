@@ -12,7 +12,7 @@ import Ice40.Clock (Lattice12Mhz,latticeRst)
 echo :: HiddenClockResetEnable dom => Signal dom Bit -> Signal dom Bit
 echo rx = txBit<$>o
   where
-    o = uart 624$UARTI<$>rxWord`fmap`o<*>pure False<*>pure Nothing<*>rx<*>pure False<*>pure False
+    o = uart 103$UARTI<$>rxWord`fmap`o<*>pure False<*>pure Nothing<*>rx<*>pure False<*>pure False
 
 {-# NOINLINE topEntity #-}
 topEntity
